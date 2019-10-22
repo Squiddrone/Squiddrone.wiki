@@ -2,4 +2,5 @@
 <br>
 **Hardware**<br>
 [**Used Hardware**](Used-Hardware)<br>
+**Requirements**<br>
 [**Glossary Requirements**](Glossary-Requirements)<br>
