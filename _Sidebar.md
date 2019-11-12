@@ -6,4 +6,4 @@
 [**Glossary Requirements**](Glossary-Requirements)<br>
 **Work instructions**<br>
 [**Branching concept**](Branching-concept)<br>
-
+[**CPP Style Guide**](CPP---Style-Guide)<br>
