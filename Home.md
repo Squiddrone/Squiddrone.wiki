@@ -4,3 +4,4 @@ Welcome to the Squiddrone wiki!
 [Glossary Requirements](Glossary-Requirements) \
 [Branching concept](Branching-concept) \
 [CPP Style Guide](CPP---Style-Guide)
+[User stories template](User-stories-template)
