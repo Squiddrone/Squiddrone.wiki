@@ -7,3 +7,4 @@
 **Work instructions**<br>
 [**Branching concept**](Branching-concept)<br>
 [**CPP Style Guide**](CPP---Style-Guide)<br>
+[**User stories template**](User-stories-template)<br>
