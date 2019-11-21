@@ -1,1 +1,1 @@
-- The [CppCoreGuidlines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md) are used for writting C++ code.
+- The [Google c++ Style Guide](https://google.github.io/styleguide/cppguide.html) are used for writing C++ code.
