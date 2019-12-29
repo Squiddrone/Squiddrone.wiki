@@ -5,4 +5,4 @@ Welcome to the Squiddrone wiki!
 [Branching concept](Branching-concept) \
 [CPP Style Guide](CPP---Style-Guide) \
 [User stories template](User-stories-template) \
-[HowTo Setup Development Environment](Howto_setup_DevEnv)
+[HowTo Setup Development Environment](Howto-setup-the-Development-Environment)
