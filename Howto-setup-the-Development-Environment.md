@@ -28,4 +28,4 @@ Of course you can also download the toolchain you like from [ARM gcc](https://de
 Other Prerequisitions:
 -   CMake, v3.12.4
 -   doxygen, v1.8.11 (only for code documentation)
--   lcov, v1.14 (only for code coverage)
+-   lcov, v1.12 (only for code coverage)
