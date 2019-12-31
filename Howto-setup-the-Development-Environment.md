@@ -24,3 +24,8 @@ fi
 ```
 
 Of course you can also download the toolchain you like from [ARM gcc](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) extract it where you want and add it to the *PATH*.
+
+Other Prerequisitions:
+-   CMake, v3.12.4
+-   doxygen, v1.8.11 (only for code documentation)
+-   lcov, v1.14 (only for code coverage)
