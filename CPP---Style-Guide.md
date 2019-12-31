@@ -1,1 +1,1 @@
-- The [Google c++ Style Guide](https://google.github.io/styleguide/cppguide.html) are used for writing C++ code.
+- The [Google c++ Style Guide](https://google.github.io/styleguide/cppguide.html) is used for writing C++ code.
