@@ -8,4 +8,4 @@ Acceptance criteria for a review:
 -   All unit tests should pass, unless otherwise intended (Report CI)
 -   Code Coverage higher or same as before ([CodeCov](https://codecov.io/gh/elheck/squiddrone)))
 
-If all criteria of the review are fulfilled, the pull request must be set to approved. Mergify then takes over the merge into the dev.
+If all criteria of the review are fulfilled, the pull request must be set to approved. Mergify then takes over the merge into the **dev** branch.
