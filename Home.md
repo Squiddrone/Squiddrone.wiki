@@ -1,9 +1,5 @@
 Welcome to the Squiddrone wiki!
 
-[Used Hardware](Used-Hardware) \
-[Glossary Requirements](Glossary-Requirements) \
-[Branching concept](Branching-concept) \
-[CPP Style Guide](CPP---Style-Guide) \
-[User stories template](User-stories-template) \
-[HowTo Setup Development Environment](Howto-setup-the-Development-Environment) \
-[Doxygen Documentation](https://elheck.github.io/Squiddrone/)
+These pages are primarily intended for those who wish to contribute to the Squiddrone project by submitting bug reports, suggesting new features, commenting on new ideas, or even by submitting pull requests.
+
+Please refer to the sidebar (on the right) for details on Project Management, Contributing to Code, and Documentation.
