@@ -17,7 +17,7 @@ foo@bar:~$ export PATH=$HOME/arm-gcc-toolchain/bin:$PATH
 
 Keep in mind: This is only active for one session. If you would like to add this at every system start, just at it to your e.g. ~/.profile.
 
-```shellscript
+```bash
 if [ -d "$HOME/arm-gcc-toolchain/bin" ] ; then
     PATH="$HOME/arm-gcc-toolchain/bin:$PATH"
 fi
