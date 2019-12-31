@@ -7,3 +7,5 @@ Acceptance criteria for a review:
 -   No Code Issues present ([Codacy](https://www.codacy.com/manual/elheck/Squiddrone?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=elheck/Squiddrone&amp;utm_campaign=Badge_Grade))
 -   All unit tests should pass, unless otherwise intended (Report CI)
 -   Code Coverage higher or same as before ([CodeCov](https://codecov.io/gh/elheck/squiddrone)))
+
+If all criteria of the review are fulfilled, the pull request must be set to approved. Mergify then takes over the merge into the dev.
