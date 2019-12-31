@@ -7,6 +7,7 @@
 **Work instructions**<br>
 [**Howto setup DevEnv**](Howto-setup-the-Development-Environment)<br>
 [**Branching concept**](Branching-concept)<br>
+[**Review procedure**](Review-procedure)<br>
 [**CPP Style Guide**](CPP---Style-Guide)<br>
 [**User stories template**](User-stories-template)<br>
 **Source code documentation**<br>
