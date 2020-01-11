@@ -13,3 +13,4 @@
 [**User stories template**](User-stories-template)<br>
 **Source code documentation**<br>
 [**Doxygen Documentation**](https://elheck.github.io/Squiddrone/)<br>
+[**UML model**](UML-model)<br>
