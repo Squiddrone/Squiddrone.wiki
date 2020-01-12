@@ -17,4 +17,3 @@
 [**UML model**](UML-model)<br>
 [**System model**](SysML-model)<br>
 
-https://github.com/elheck/Squiddrone/wiki/Guideline-for-embedded-modern-CPP
