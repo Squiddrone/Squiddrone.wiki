@@ -11,3 +11,16 @@ To use VSCode effectively, the following plugins are recommended:
 - [EditorConfig](https://github.com/editorconfig/editorconfig-vscode.git)
 
 To setup the project, simply start VSCode in the root folder. To build the binary, the toolchain *armgcc_toolchain* must be selected.
+
+You should now see that CMake creates the project without errors.
+
+```console
+[cmake] Google Tests: OFF
+[cmake] Coverage reporting: OFF
+[cmake] Generate documentation: OFF
+[cmake] Toolchain File: ../squidDrone/cmake/gnu_arm_stm32_toolchain.cmake
+[cmake] Configuring done
+[cmake] Generating done
+```
+
+Now switch to the CMake view and click on *Build*. The build should run without errors.
