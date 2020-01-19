@@ -75,3 +75,23 @@ In the console, change to the folder */Squiddrone/squidDrone/build_unittests/tes
 ```console
 foo@bar:~/Squiddrone/squidDrone/build_unittests/tests$ ./your_test_package
 ```
+
+You should see some Output like for example:
+
+```console
+foo@bar:~/Squiddrone/squidDrone/build_unittests/tests$ ./your_test_package
+[==========] Running 3 tests from 1 test case.
+[----------] Global test environment set-up.
+[----------] 3 tests from your_test_package
+[ RUN      ] your_test_package.test1
+[       OK ] your_test_package.test1 (0 ms)
+[ RUN      ] your_test_package.test2
+[       OK ] your_test_package.test2 (0 ms)
+[ RUN      ] your_test_package.test3
+[       OK ] your_test_package.test3 (0 ms)
+[----------] 3 tests from your_test_package (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test case ran. (0 ms total)
+[  PASSED  ] 3 tests.
+```
