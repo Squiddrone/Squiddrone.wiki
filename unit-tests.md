@@ -1,4 +1,4 @@
-# Howto add new Unittests
+# Add new unit tests
 
 All unit tests should be stored in the */tests* folder.
 To add the tests in CMake, you have to add some informations in */tests/CMakeLists.txt*.
@@ -62,13 +62,13 @@ if(CODE_COVERAGE)
 endif(CODE_COVERAGE)
 ```
 
-# build the unit tests
+# Build the unit tests
 
 Just execute the bash script *build_unittests.sh*.
 ```console
 foo@bar:~/Squiddrone$ ./build_unittests.sh
 ```
-# run the unit tests
+# Run the unit tests
 
 In the console, change to the folder */Squiddrone/squidDrone/build_unittests/tests* and run your newly created test_package:
 
