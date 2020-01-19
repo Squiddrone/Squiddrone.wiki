@@ -6,6 +6,7 @@
 [**Glossary Requirements**](Glossary-Requirements)<br>
 **Work instructions**<br>
 [**Howto setup DevEnv**](Howto-setup-the-Development-Environment)<br>
+[**IDE (recommended)**](IDE-(recommended))<br>
 [**Branching concept**](Branching-concept)<br>
 [**Development concept**](Development-concept)<br>
 [**Review procedure**](Review-procedure)<br>
