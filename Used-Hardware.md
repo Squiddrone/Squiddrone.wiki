@@ -11,6 +11,6 @@
 -   Transceiver: 1100 meter Long Distance NRF24L01+PA+LNA Antenna Wireless Transceiver communication module
 -   Air pressure sensor: GY-68 BMP180 digital air pressure sensor board module
 -   RGB LED 4 pins
--   MCU-Development Board: Nucleo32-STM32G431KB
+-   MCU-Development Board: [Nucleo32-STM32G431KB](nucleo32-config)
 
 ![scematic_drone_wiring](https://user-images.githubusercontent.com/48162347/71542976-e944dd80-296d-11ea-86d3-1bc45f189f53.png)
