@@ -13,4 +13,4 @@
 -   RGB LED 4 pins
 -   MCU-Development Board: [Nucleo32-STM32G431KB](Nucleo32-solderbridge-config)
 
-![scematic_drone_wiring](https://user-images.githubusercontent.com/48162347/71542976-e944dd80-296d-11ea-86d3-1bc45f189f53.png)
+![scematic_drone_wiring](https://user-images.githubusercontent.com/53154201/74875730-0771fd00-5363-11ea-8308-0bb35cc6afb7.png)
