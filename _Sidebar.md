@@ -17,6 +17,6 @@
 **Source code documentation**<br>
 [**Doxygen Documentation**](https://elheck.github.io/Squiddrone/)<br>
 [**UML model**](UML-model)<br>
-**System concept**
-[**System model**](SysML-model)<br>
+**System concept**<br>
+    [**System model**](SysML-model)<br>
 
