@@ -12,6 +12,6 @@
 -   Air pressure sensor: GY-68 BMP180 digital air pressure sensor board module
 -   RGB LED 4 pins
 -   MCU-Development Board: [Nucleo32-STM32G431KB](Nucleo32-solderbridge-config)
--   [DIY Core distribution board](core-dist-board)
+-   [DIY Core distribution board](Core-distribution-board)
 
 ![scematic_drone_wiring](https://user-images.githubusercontent.com/53154201/74875730-0771fd00-5363-11ea-8308-0bb35cc6afb7.png)
