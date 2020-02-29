@@ -1,0 +1,1 @@
+The core distribution board holds the MCU, the environmental sensor, the IMU and provides connectors to all other peripherals. Power is supplied from the PDB.
