@@ -1,1 +1,0 @@
-![SquidDrone_IBD_electrical](https://user-images.githubusercontent.com/42233292/72211382-b866bb80-34ca-11ea-8d08-fa80cf0fe615.png)
