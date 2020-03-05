@@ -1,3 +1,3 @@
 **SysML structural diagrams**<br>
-[SquidDrone electrical IBD](SysML-IBD-SquidDrone-electrical)<br>
+[SquidDrone logical IBD](SysML-IBD-SquidDrone-logical)<br>
 **SysML behavioural diagrams**<br>
