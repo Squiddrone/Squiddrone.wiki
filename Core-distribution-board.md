@@ -2,6 +2,7 @@ The core distribution board holds the MCU, the environmental sensor, the IMU and
 
 ![SquidDrone_CoreDistributionBoard_Schematics](https://user-images.githubusercontent.com/42233292/77156952-ba3b9500-6aa0-11ea-831d-43381732e6be.png)<br>
 
-![SquidDrone_CoreDistributionBoard_Top](https://user-images.githubusercontent.com/42233292/77157142-12729700-6aa1-11ea-8f2b-7e73a4964019.png)<br>
+![SquidDrone_CoreDistributionBoard_Top](https://user-images.githubusercontent.com/42233292/77158346-6bdbc580-6aa3-11ea-8c57-e27795ec1676.png)<br>
 
-![SquidDrone_CoreDistributionBoard_Bottom](https://user-images.githubusercontent.com/42233292/77157151-16061e00-6aa1-11ea-9324-aa05d8c6fc74.png)<br>
+![SquidDrone_CoreDistributionBoard_Bottom](https://user-images.githubusercontent.com/42233292/77158344-6b432f00-6aa3-11ea-90c8-b470cd6204eb.png)<br>
+
