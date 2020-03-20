@@ -1,7 +1,7 @@
 The core distribution board holds the MCU, the environmental sensor, the IMU and provides connectors to all other peripherals. Power is supplied from the PDB.
 
-![CDB top](https://user-images.githubusercontent.com/42233292/75609620-780add80-5b0a-11ea-9649-0c6ff5db2306.png)<br>
-[CDB top layer as pdf](https://github.com/elheck/Squiddrone/files/4270423/SquidDrone_CoreDistributionBoard_top.pdf)<br>
+![SquidDrone_CoreDistributionBoard_Schematics](https://user-images.githubusercontent.com/42233292/77156952-ba3b9500-6aa0-11ea-831d-43381732e6be.png)<br>
 
-![CDB bottom](https://user-images.githubusercontent.com/42233292/75609617-74775680-5b0a-11ea-99c7-bd73f9d7de66.png)<br>
-[CDB bottom layer as pdf](https://github.com/elheck/Squiddrone/files/4270424/SquidDrone_CoreDistributionBoard_bottom.pdf)<br>
+![SquidDrone_CoreDistributionBoard_Top](https://user-images.githubusercontent.com/42233292/77157142-12729700-6aa1-11ea-8f2b-7e73a4964019.png)<br>
+
+![SquidDrone_CoreDistributionBoard_Bottom](https://user-images.githubusercontent.com/42233292/77157151-16061e00-6aa1-11ea-9324-aa05d8c6fc74.png)<br>
