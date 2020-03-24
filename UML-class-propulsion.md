@@ -1,1 +1,1 @@
-![Propulsion_class](https://user-images.githubusercontent.com/42242163/77254514-b9059600-6c61-11ea-9f66-d9e16476d401.png)
+![Propulsion_class](https://user-images.githubusercontent.com/42242163/77452296-1599ba00-6df6-11ea-8db4-4651eb2dd1d6.png)
