@@ -1,3 +1,12 @@
+# GitPod
+
+We recommend simply using GitPod. 
+
+All dependencies and prerequisites are already installed inside the Docker container.
+We also recommend installing the GitPod browser extension.
+
+To launch Gitpod on the Dev branch, simply open this link: https://gitpod.io/#https://github.com/elheck/Squiddrone/tree/dev
+
 # Linux
 
 The easiest way to install the armgcc toolchain, is to copy *GCC_URL* from [.travis.yml](https://github.com/elheck/Squiddrone/blob/dev/.travis.yml) and export it on a shell.
