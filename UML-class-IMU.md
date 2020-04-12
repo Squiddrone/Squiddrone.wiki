@@ -1,0 +1,1 @@
+![IMU_class](https://user-images.githubusercontent.com/48162347/79063069-ab12c600-7c9f-11ea-84d7-3ba432cf76eb.png)
