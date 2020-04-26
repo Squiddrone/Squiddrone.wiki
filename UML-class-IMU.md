@@ -1,1 +1,1 @@
-![IMU_class](https://user-images.githubusercontent.com/48162347/80314472-fb3a6e00-87f1-11ea-959b-36d774597b8b.png)
+![IMU_class](https://user-images.githubusercontent.com/48162347/80315343-312e2100-87f7-11ea-94df-c496eee8fb4e.png)
