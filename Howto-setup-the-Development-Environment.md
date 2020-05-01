@@ -7,6 +7,10 @@ We also recommend installing the GitPod browser extension.
 
 To launch Gitpod on the Dev branch, simply open this link: https://gitpod.io/#https://github.com/elheck/Squiddrone/tree/dev
 
+## Use of private mailadress with GitPod
+
+Look here: https://github.com/gitpod-io/gitpod/issues/387
+
 # Linux
 
 The easiest way to install the armgcc toolchain, is to copy *GCC_URL* from [.travis.yml](https://github.com/elheck/Squiddrone/blob/dev/.travis.yml) and export it on a shell.
