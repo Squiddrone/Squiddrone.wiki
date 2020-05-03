@@ -3,7 +3,7 @@ When creating doxygen annotations the comment styles described below should be u
 ## Documentation for classes, class members, files, etc.
 Use multiline comment style.
 Example:
-
+```
 /**
 * @class BestClassInWorld 
 * @brief This is the description for the best class in the world.
@@ -26,3 +26,4 @@ class BestClassInWorld {
       */
       auto best_member_function_in_world(auto my_first_parameter, auto my_second_parameter) -> some_type;
 };
+```
