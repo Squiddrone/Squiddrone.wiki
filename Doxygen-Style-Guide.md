@@ -12,13 +12,13 @@ Example:
 class BestClassInWorld {
   public:
     /** 
-    * @brief This is the description for the best member function in the world.
+    * @brief This is the description for the best member function.
     * 
     * @param my_first_parameter This is a description.
     * @param my_second_parameter This is also a description.
     * @return some_type This is a description of the functions' return value.
     */
-    auto best_member_function_in_world(auto my_first_parameter, auto my_second_parameter) -> some_type;
+    auto best_member_function(auto my_first_parameter, auto my_second_parameter) -> some_type;
 };
 ```
 ## Documentation for data members, definitions, etc.
