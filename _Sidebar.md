@@ -12,7 +12,7 @@
 [**Unit tests**](unit-tests)<br>
 [**Review procedure**](Review-procedure)<br>
 [**CPP Style Guide**](CPP---Style-Guide)<br>
-[**Doxygen Style Guide**](dox-Style-Guide)<br>
+[**Doxygen Style Guide**](Doxygen-Style-Guide)<br>
 [**User stories template**](User-stories-template)<br>
 [**Embedded CPP guidelines**](Guideline-for-embedded-modern-CPP)<br>
 **Source code documentation**<br>
