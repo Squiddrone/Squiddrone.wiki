@@ -2,6 +2,7 @@
 When creating doxygen annotations the comment styles described below should be used.
 ## Documentation for classes, member functions, files, etc.
 Use multiline comment style.<br>
+<br>
 Example:
 ```
 /**
@@ -21,7 +22,8 @@ class BestClassInWorld {
 };
 ```
 ## Documentation for data members, definitions, etc.
-Use single line comment style.
+Use single line comment style.<br>
+<br>
 Example:
 ```
 struct my_struct{
