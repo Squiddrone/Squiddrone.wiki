@@ -24,8 +24,8 @@ class BestClassInWorld {
 Use single line comment style.
 Example:
 ```
-my_struct{
-  first_member, /// This is the first description.
-  second_member /// This is the second description.
+struct my_struct{
+  first_member; /// This is the first description.
+  second_member; /// This is the second description.
 };
 ```
