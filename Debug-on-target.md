@@ -15,5 +15,6 @@ The project structure should now be shown in the **Project Explorer** with all i
 Now select the project itself by clicking on the top entry in the project explorer tree and then click the hammer symbol or do a **right click -> Build Project**.<br>
 The binary is now generated and can be examined under the **Binaries** entry in the project explorer tree.<br>
 Connect your Nucleo 32 board via the USB port.<br>
-Next do a right click on the project and select **Debug As -> STM Cortex-M C/C++ Application** from the context menu. As per default a hardware breakpoint is set at the main function.<br>
-If no Debug configuration exists, the creation dialog opens. It should not be necessary to make any changes there. Debug session can be launched by clicking **Debug** in the low right corner.
+Next do a right click on the project and select **Debug As -> STM Cortex-M C/C++ Application** from the context menu.<br> 
+If no Debug configuration exists, the creation dialog opens. It should not be necessary to make any changes there. Debug session can be launched by clicking **Debug** in the low right corner.<br>
+As per default a hardware breakpoint is set at the main function.<br>
