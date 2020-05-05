@@ -8,6 +8,7 @@ Example:
 /**
  * @class BestClassInWorld 
  * @brief This is the description for the best class in the world.
+ *
  */
 class BestClassInWorld {
   public:
@@ -17,6 +18,7 @@ class BestClassInWorld {
      * @param my_first_parameter This is a description.
      * @param my_second_parameter This is also a description.
      * @return some_type This is a description of the functions' return value.
+     *
      */
     auto best_member_function(auto my_first_parameter, auto my_second_parameter) -> some_type;
 };
