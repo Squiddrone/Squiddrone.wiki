@@ -2,6 +2,7 @@
 <br>
 **Hardware**<br>
 [**Used Hardware**](Used-Hardware)<br>
+[**Solderbridge config**](Nucleo32-solderbridge-config)<br>
 **Requirements**<br>
 [**Glossary Requirements**](Glossary-Requirements)<br>
 **Work instructions**<br>
