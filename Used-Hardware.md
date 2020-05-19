@@ -6,7 +6,7 @@
 -   Time-of-Flight: GY-53-L1X Laser Ranging VL53L1X TOF
 -   Power Distribution Board: Matek Systeme PDB-XT60 W / BEC 5V & 12V
 -   Adapter Cable XT60 to EC3: 14AWG 3CM XT60 female EC3 male
--   IMU: MPU-9250 GY-9250 9 axis sensor module I2C SPI
+-   IMU: MPU-9255 GY-9255 9 axis sensor module I2C
 -   GPS: Geekcreit® 1-5Hz VK2828U7G5LF TTL GPS-Module with antenna 1-5Hz with EEPROM
 -   Transceiver: 1100 meter Long Distance NRF24L01+PA+LNA Antenna Wireless Transceiver communication module
 -   Air pressure sensor: GY-68 BMP180 digital air pressure sensor board module
