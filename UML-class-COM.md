@@ -1,1 +1,1 @@
-Bild folgt
+![com Class Diagram](https://user-images.githubusercontent.com/42233292/82870334-0d621600-9f30-11ea-9bed-6412dd325e37.png)
