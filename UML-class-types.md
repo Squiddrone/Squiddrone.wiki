@@ -1,1 +1,1 @@
-![Types Class Diagram](https://user-images.githubusercontent.com/48162347/80308307-8bff5280-87ce-11ea-8422-d0a09863f962.png)
+![Types Class Diagram](https://user-images.githubusercontent.com/42233292/83447224-652cdf80-a450-11ea-9338-3dd4e3b83bf0.png)
