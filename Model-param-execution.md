@@ -4,7 +4,6 @@ In order to perform calculations and/or automated analysis of model parts, a Pyt
 ## Modeling structure
 
 The analysis and solver scripts depend on a specific structure of a XML file that can be exported from within Visual Paradigm. The following guideline must be followed:
-Analyze parametrical diagram. Prerequisites:
 - Constraint must be formulated in a python conformant way (i.e. c\*\*2=a\*\*2+b\*\*2)
 - "to"-end of the binding connectors must point to the constraint property
 - result property must contain the string "result" as initial value 
