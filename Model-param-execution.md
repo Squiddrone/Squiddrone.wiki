@@ -10,3 +10,7 @@ The analysis and solver scripts depend on a specific structure of a XML file tha
 - constraint property must have stereotype „analyzable“
 - result variable must be noted at the left side of the "=" (i.e. C=A*B), the same
   applies to inequations (i.e. C<A*B)
+
+## Model export
+
+The complete model must be exported. Choose simple mode.
