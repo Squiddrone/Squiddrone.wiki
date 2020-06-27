@@ -10,7 +10,7 @@ The analysis and solver scripts depend on a specific structure of a XML file tha
 - constraint property must have stereotype „analyzable“
 - result variable must be noted at the left side of the "=" (i.e. C=A*B), the same
   applies to inequations (i.e. C<A*B)
-- Autosum function is available. Use is: autosum(TYPE), with TYPE -> Name of the type associated with the properties that are to be searched for automatically.
+- Autosum function is available. Use is: autosum(TYPE), with TYPE -> Name of the type associated with the properties that are to be searched for automatically. I.e. autosum(Weight) searches for all occurrences of properties typed by the Value type 'Weight' and sums up the associated value.
 
 ## Model export
 
