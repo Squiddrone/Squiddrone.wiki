@@ -10,8 +10,9 @@ The analysis and solver scripts depend on a specific structure of a XML file tha
 - constraint property must have stereotype „analyzable“
 - result variable must be noted at the left side of the "=" (i.e. C=A*B), the same
   applies to inequations (i.e. C<A*B)
+- Autosum function is available. Use is: autosum(TYPE), with TYPE -> Name of the type associated with the properties that are to be searched for automatically.
 
 ## Model export
 
-The complete model must be exported. Go to Projects tab -> export -> XML. Choose simple XML structure and set the checkbox for 'Export project'.
+The complete model must be exported. Go to Projects tab -> export -> XML. Choose simple XML structure and set the checkbox for 'Export project'. The save path must be entered as variable value (project_file) in the main.py script file.
 ![grafik](https://user-images.githubusercontent.com/42233292/85929484-9ebd0300-b8b5-11ea-8a20-8987f3cfd259.png)
