@@ -13,4 +13,5 @@ The analysis and solver scripts depend on a specific structure of a XML file tha
 
 ## Model export
 
-The complete model must be exported. Choose simple mode.
+The complete model must be exported. Go to Projects tab -> export -> XML. Choose simple XML structure and set the checkbox for 'Export project'.
+![grafik](https://user-images.githubusercontent.com/42233292/85929484-9ebd0300-b8b5-11ea-8a20-8987f3cfd259.png)
