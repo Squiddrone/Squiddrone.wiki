@@ -18,6 +18,7 @@
 [**Doxygen Style Guide**](Doxygen-Style-Guide)<br>
 [**User stories template**](User-stories-template)<br>
 [**Embedded CPP guidelines**](Guideline-for-embedded-modern-CPP)<br>
+[**Versioning concept**](Versioning-concept)<br>
 **Source code documentation**<br>
 [**Doxygen Documentation**](https://elheck.github.io/Squiddrone/)<br>
 [**UML model**](UML-model)<br>
