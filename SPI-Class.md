@@ -1,1 +1,1 @@
-![HAL SPI](https://user-images.githubusercontent.com/42233292/84302222-4667d080-ab55-11ea-806a-5c8c5850c4b9.png)
+![HAL SPI](https://user-images.githubusercontent.com/42233292/98406502-5e913c80-206e-11eb-9dd7-9ac5b1bf5156.png)
