@@ -2,7 +2,7 @@ If there is a pull request, a developer can pull it as long as he can evaluate i
 
 Acceptance criteria for a review:
 -   functional correctness
--   successful build ([Travis CI](https://travis-ci.com/elheck/Squiddrone))
+-   successful build ([Build Action](https://github.com/Squiddrone/Squiddrone/actions))
 -   StyleGuide followed ([CodeFactor](https://www.codefactor.io/repository/github/elheck/squiddrone))
 -   No Code Issues present ([Codacy](https://www.codacy.com/manual/elheck/Squiddrone?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=elheck/Squiddrone&amp;utm_campaign=Badge_Grade))
 -   All unit tests should pass, unless otherwise intended (Report CI)
