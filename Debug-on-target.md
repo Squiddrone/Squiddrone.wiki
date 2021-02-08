@@ -1,6 +1,6 @@
 # Debugging on the Nucleo32 using STMCube IDE 1.3
 ## Prerequisites
-* Recent version of STMCube IDE to be obtained from [ST homepage](https://www.st.com/en/development-tools/stm32cubeide.html)
+* Version 1.3 of STMCube IDE to be obtained from [ST homepage](https://www.st.com/en/development-tools/stm32cubeide.html)
 * USB access to Nucleo32 board must be working
 
 ## Setup procedure (draft)
