@@ -93,3 +93,6 @@ As per default a hardware breakpoint is set at the main function.<br>
     ]
 }
 ```
+
+### Debugging
+* Press F5 to start debugging and choose the configuration with the name you gave it in the `launch.json`
