@@ -1,5 +1,6 @@
-# Debugging on the Nucleo32 using one of two methods:
-
+# Debugging on the Nucleo32 using one of two methods
+<br/><br/>
+<br/><br/>
 ## Method 1: STMCube IDE 1.3
 ### Prerequisites
 * Version 1.3 of STMCube IDE to be obtained from [ST homepage](https://www.st.com/en/development-tools/stm32cubeide.html)
@@ -21,7 +22,8 @@ Next do a right click on the project and select **Debug As -> STM Cortex-M C/C++
 If no Debug configuration exists, the creation dialog opens. It should not be necessary to make any changes there. Debug session can be launched by clicking **Debug** in the low right corner.<br>
 As per default a hardware breakpoint is set at the main function.<br>
 
-
+<br/><br/>
+<br/><br/>
 ## Method 2: VSCode Cortex-Debug Plugin
 ### Prerequisites
 * STMCube IDE has to be obtained from [ST homepage](https://www.st.com/en/development-tools/stm32cubeide.html).
