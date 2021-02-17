@@ -56,6 +56,7 @@ As per default a hardware breakpoint is set at the main function.<br>
 ```
   * This is an example of mine, you need to adjust it to the paths that are correct for your system
 
+
 ```
 {
     "configurations": [
