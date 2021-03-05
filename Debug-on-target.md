@@ -27,8 +27,8 @@ As per default a hardware breakpoint is set at the main function.<br>
 ### Prerequisites
 * The VsCode Plugin [Cortex-Debug](https://marketplace.visualstudio.com/items?itemName=marus25.cortex-debug) has to be installed.
 * STMCube IDE has to be obtained from [ST homepage](https://www.st.com/en/development-tools/stm32cubeide.html).
-* In non-Windows Systems the shared library for the stlink usb connection provided by STM has to be added to the system library path. For example for Ubuntu 20.04 you have to create a new file in the folder ` /etc/ld.so.conf.d/ ` with a name ending in `.conf`. In my case this is `cortex_debug.conf` and it contains the path to the library folder of STM32CubeIde, in my case `/opt/st/stm32cubeide_1.3.0/plugins/com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.linux64_1.3.0.202002181050/tools/lib/`.
-* Make sure the STM32G431xx.svd file is present at the top level of the repository.
+* In non-Windows Systems the shared library for the stlink usb connection provided by STM has to be added to the system library path. For example for Ubuntu 20.04 you have to create a new file in the folder ` /etc/ld.so.conf.d/ ` with a name ending in `.conf`. In my case this is `cortex_debug.conf` and it contains the path to the library folder of STM32CubeIde, in my case `/opt/st/stm32cubeide_1.3.0/plugins/com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.linux64_1.3.0.202002181050/tools/lib/`. After you added the path you have to execute `ldconfig` to set the new configuration active.
+* Make sure the STM32G431xx.svd file is present at the top level of the repository. You can get the .svd file from [the CMSIS tree](https://github.com/posborne/cmsis-svd/tree/master/data/STMicro).
 
 
 ### Setup
