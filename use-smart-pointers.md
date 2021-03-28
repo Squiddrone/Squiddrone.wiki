@@ -1,5 +1,5 @@
 Storing a reference to another class in order to implement a composition relation is a potential vulnerability.
-```
+```c++
 class BadExample {
 private:
 OtherClass &reference;
