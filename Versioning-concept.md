@@ -1,1 +1,1 @@
-To ensure a universally applicaple versioning scheme, semantic versioning shall be used. For details see https://semver.org/
+To ensure a universally applicable versioning scheme, semantic versioning shall be used. For details see https://semver.org/
