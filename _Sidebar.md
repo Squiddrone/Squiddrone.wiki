@@ -6,6 +6,8 @@
 **Requirements**<br>
 [**User Stories**](user-stories)<br>
 [**Glossary Requirements**](Glossary-Requirements)<br>
+**Best practices**<br>
+[**Smart pointer use**](use-smart-pointers)<br>
 **Work instructions**<br>
 [**Howto setup DevEnv**](Howto-setup-the-Development-Environment)<br>
 [**IDE (recommended)**](IDE-(recommended))<br>
