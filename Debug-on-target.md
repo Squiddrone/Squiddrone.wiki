@@ -6,11 +6,12 @@
 * USB access to Nucleo32 board must be working
 
 ### Setup procedure (draft)
-1. Checkout branch 'dev_debug_hardware_stmcubeide'
-2. Launch STMCube IDE.
-3. In the **Project Explorer** do a **right click -> Import...**
-4. Select option **General -> Projects from Folder or Archive**, click Next
-5. As Import source choose **Directory** and browse to the **squidDrone** folder inside the repo structure (i.e. if you cloned into SquidDrone choose SquidDrone/squidDrone), click **Finish**
+1. Checkout branch to build from
+2. Add all relevant include Pathes to Properties -> C/C++ Build -> Settings -> MCU GCC Compiler -> Include paths and MCU G++ Compiler -> Include paths
+3. Launch STMCube IDE.
+4. In the **Project Explorer** do a **right click -> Import...**
+5. Select option **General -> Projects from Folder or Archive**, click Next
+6. As Import source choose **Directory** and browse to the **squidDrone** folder inside the repo structure (i.e. if you cloned into SquidDrone choose SquidDrone/squidDrone), click **Finish**
 
 ### Debugging
 The project structure should now be shown in the **Project Explorer** with all include and source paths set correctly.<br>
