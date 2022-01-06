@@ -5,3 +5,4 @@
 [Types class](UML-class-types)<br>
 [I2C class](I2C-Class)<br>
 [SPI class](SPI-Class)<br>
+[Utilities](Utilities)<br>
